@@ -1,0 +1,61 @@
+body{
+font-family: Arial;
+margin:0;
+padding:0;
+text-align:center;
+background:#f5f5f5;
+}
+
+header{
+background:#2c7be5;
+color:white;
+padding:20px;
+}
+
+.carousel img{
+width:80%;
+border-radius:10px;
+}
+
+button{
+padding:10px 15px;
+margin:10px;
+border:none;
+background:#2c7be5;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+.quiz,.api{
+margin:40px;
+padding:20px;
+background:white;
+border-radius:10px;
+}
+
+/* Responsive Design */
+
+@media (max-width:768px){
+
+.carousel img{
+width:95%;
+}
+
+.quiz,.api{
+margin:20px;
+}
+
+}
+
+@media (max-width:480px){
+
+h1{
+font-size:22px;
+}
+
+button{
+width:100%;
+}
+
+}

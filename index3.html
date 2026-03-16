@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Learning App</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+
+<body>
+
+<header>
+<h1>Smart Learning App</h1>
+</header>
+
+<!-- Image Carousel -->
+<section class="carousel">
+    <img id="carousel-img" src="https://picsum.photos/800/300?1">
+    <div>
+        <button onclick="prevImage()">Prev</button>
+        <button onclick="nextImage()">Next</button>
+    </div>
+</section>
+
+<!-- Quiz Section -->
+<section class="quiz">
+<h2>Quick Quiz</h2>
+
+<p id="question"></p>
+
+<div id="answers"></div>
+
+<button onclick="nextQuestion()">Next</button>
+
+<p id="score"></p>
+
+</section>
+
+<!-- API Section -->
+<section class="api">
+<h2>Random Joke 😂</h2>
+
+<button onclick="getJoke()">Get Joke</button>
+
+<p id="joke"></p>
+
+</section>
+
+<script src="script3.js"></script>
+
+</body>
+</html>
